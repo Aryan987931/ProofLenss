@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lensGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3d58d"/>
+      <stop offset="50%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3d58d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b0e17" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090b12"/>
+  <circle cx="29" cy="29" r="20" fill="url(#coreGlow)"/>
+  <circle cx="29" cy="29" r="16" stroke="url(#lensGrad)" stroke-width="3.5"/>
+  <path d="M22.5 29.5L27 34L36.5 23.5" stroke="#f3d58d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41 41L53 53" stroke="url(#lensGrad)" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+
